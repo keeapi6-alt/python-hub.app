@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingLeft="16dp">
+        <ImageView
+            android:layout_width="24dp" android:layout_height="24dp"
+            android:src="@drawable/ic_settings" android:tint="@color/accent_light"/>
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp" android:text="Settings"
+            android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+
+            <TextView style="@style/SettingsHeader" android:text="Theme"/>
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:orientation="vertical">
+                <LinearLayout
+                    android:id="@+id/theme_navy"
+                    android:layout_width="match_parent" android:layout_height="52dp"
+                    android:clickable="true" android:gravity="center_vertical"
+                    android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="16dp">
+                    <TextView
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Dark Navy" android:textColor="@color/text_primary" android:textSize="15sp"/>
+                    <ImageView
+                        android:id="@+id/theme_navy_check"
+                        android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_check" android:tint="@color/accent_light"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/theme_black"
+                    android:layout_width="match_parent" android:layout_height="52dp"
+                    android:clickable="true" android:gravity="center_vertical"
+                    android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="16dp">
+                    <TextView
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Pure Black" android:textColor="@color/text_primary" android:textSize="15sp"/>
+                    <ImageView
+                        android:id="@+id/theme_black_check"
+                        android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_check" android:tint="@color/accent_light"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView style="@style/SettingsHeader" android:text="Python runtime"/>
+            <TextView
+                android:id="@+id/settings_runtime"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:lineSpacingExtra="3dp"
+                android:padding="16dp" android:text="Checking…"
+                android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+            <TextView style="@style/SettingsHeader" android:text="Storage"/>
+            <TextView
+                android:id="@+id/settings_storage"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:lineSpacingExtra="3dp"
+                android:padding="16dp" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+            <Button
+                android:id="@+id/settings_clear"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_btn_outline"
+                android:stateListAnimator="@null" android:textAllCaps="false"
+                android:text="Clear execution history"
+                android:textColor="@color/text_primary" android:textSize="14sp"/>
+
+            <TextView style="@style/SettingsHeader" android:text="Security"/>
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card" android:lineSpacingExtra="3dp"
+                android:padding="16dp"
+                android:text="Scripts never run automatically; you must tap Run.\n\nThey run in a separate process with no app permissions, a time limit, an output limit and a memory limit. Dangerous modules (os, sys, subprocess, socket, …) are blocked and files are limited to a private sandbox folder.\n\nPython sandboxing has limitations: these guards reduce risk but are not a perfect security boundary. Only run code you trust."
+                android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+            <TextView style="@style/SettingsHeader" android:text="About"/>
+            <LinearLayout
+                android:id="@+id/settings_about"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/bg_card"
+                android:clickable="true" android:gravity="center_vertical"
+                android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="16dp">
+                <TextView
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="About Python Tools Hub" android:textColor="@color/text_primary" android:textSize="15sp"/>
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp"
+                    android:src="@drawable/ic_chevron_right" android:tint="@color/text_secondary"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

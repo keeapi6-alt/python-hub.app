@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingLeft="12dp">
+        <ImageView
+            android:id="@+id/td_back"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:clickable="true" android:padding="8dp"
+            android:src="@drawable/ic_back" android:tint="@color/text_primary"/>
+        <TextView
+            android:id="@+id/td_title"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp" android:layout_weight="1"
+            android:ellipsize="end" android:maxLines="1"
+            android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/td_icon"
+                android:layout_width="84dp" android:layout_height="84dp"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="8dp"/>
+            <TextView
+                android:id="@+id/td_name"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center"
+                android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/td_desc"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center"
+                android:textColor="@color/text_secondary" android:textSize="15sp"/>
+
+            <LinearLayout
+                android:id="@+id/td_inputs"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:orientation="vertical"/>
+
+            <LinearLayout
+                android:id="@+id/td_output_box"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_output_ok"
+                android:orientation="vertical" android:padding="14dp"
+                android:visibility="gone">
+                <LinearLayout
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView
+                        android:id="@+id/td_out_icon"
+                        android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_check_circle" android:tint="@color/green"/>
+                    <TextView
+                        android:id="@+id/td_out_label"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp" android:text="Output:"
+                        android:textColor="@color/green" android:textSize="15sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/td_output"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/green" android:textIsSelectable="true"
+                    android:textSize="14sp" android:typeface="monospace"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:orientation="horizontal">
+                <Button
+                    android:id="@+id/td_run"
+                    android:layout_width="0dp" android:layout_height="50dp"
+                    android:layout_marginRight="6dp" android:layout_weight="1"
+                    android:background="@drawable/bg_btn_primary"
+                    android:drawableLeft="@drawable/ic_play" android:drawablePadding="6dp"
+                    android:drawableTint="@color/text_primary"
+                    android:paddingLeft="22dp" android:paddingRight="22dp"
+                    android:stateListAnimator="@null" android:textAllCaps="false"
+                    android:text="Run"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold"/>
+                <Button
+                    android:id="@+id/td_back_btn"
+                    android:layout_width="0dp" android:layout_height="50dp"
+                    android:layout_marginLeft="6dp" android:layout_weight="1"
+                    android:background="@drawable/bg_btn_outline"
+                    android:drawableLeft="@drawable/ic_back" android:drawablePadding="6dp"
+                    android:drawableTint="@color/text_primary"
+                    android:paddingLeft="22dp" android:paddingRight="22dp"
+                    android:stateListAnimator="@null" android:textAllCaps="false"
+                    android:text="Back"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:orientation="horizontal">
+                <Button
+                    android:id="@+id/td_edit"
+                    android:layout_width="0dp" android:layout_height="44dp"
+                    android:layout_marginRight="6dp" android:layout_weight="1"
+                    android:background="@drawable/bg_btn_small"
+                    android:drawableLeft="@drawable/ic_edit" android:drawablePadding="6dp"
+                    android:drawableTint="@color/text_primary"
+                    android:paddingLeft="24dp" android:paddingRight="24dp"
+                    android:stateListAnimator="@null" android:textAllCaps="false"
+                    android:text="Edit"
+                    android:textColor="@color/text_primary" android:textSize="14sp"/>
+                <Button
+                    android:id="@+id/td_delete"
+                    android:layout_width="0dp" android:layout_height="44dp"
+                    android:layout_marginLeft="6dp" android:layout_weight="1"
+                    android:background="@drawable/bg_btn_small"
+                    android:drawableLeft="@drawable/ic_delete" android:drawablePadding="6dp"
+                    android:drawableTint="@color/red"
+                    android:paddingLeft="24dp" android:paddingRight="24dp"
+                    android:stateListAnimator="@null" android:textAllCaps="false"
+                    android:text="Delete"
+                    android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp" android:layout_marginLeft="4dp" android:layout_marginTop="24dp"
+                android:text="Execution history"
+                android:textColor="@color/accent_light" android:textSize="13sp" android:textStyle="bold"/>
+            <LinearLayout
+                android:id="@+id/td_history"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingLeft="12dp">
+        <ImageView
+            android:id="@+id/ta_back"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:clickable="true" android:padding="8dp"
+            android:src="@drawable/ic_back" android:tint="@color/text_primary"/>
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp" android:text="Code Execution"
+            android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center"
+        android:orientation="vertical" android:padding="24dp">
+        <ImageView
+            android:layout_width="160dp" android:layout_height="160dp"
+            android:src="@drawable/ic_success_ring"/>
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="Tool Added Successfully!"
+            android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/ta_message"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:gravity="center"
+            android:text="Your new tool is now available\nin the Tools section."
+            android:textColor="@color/text_secondary" android:textSize="15sp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/ta_go"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_btn_primary"
+        android:stateListAnimator="@null" android:textAllCaps="false"
+        android:text="Go to Tools  ›"
+        android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+</LinearLayout>
